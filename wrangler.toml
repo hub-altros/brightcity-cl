@@ -1,0 +1,13 @@
+name = "brightcity-api"
+main = "src/entry.py"
+compatibility_date = "2026-09-21"
+compatibility_flags = ["python_workers"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "brightcity"
+database_id = "cf48062b-ffcc-407e-b79a-d1977b228a67"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "4adc41fdd3a847ab87a25d88b8625551"
