@@ -129,12 +129,15 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+<<<<<<< HEAD
 .venv/
 .venv-workers/
 python_modules/
 *.pyc
 .python-version
 
+=======
+>>>>>>> github/main
 
 # Spyder project settings
 .spyderproject
@@ -205,4 +208,9 @@ dist-ssr/
 
 # â”€â”€â”€ React build artifacts (Ð½Ðµ ÐºÐ¾Ð¼Ð¼Ð¸Ñ‚Ð¸Ð¼) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 web_app/frontend/dist/
+<<<<<<< HEAD
 # Ë®ê «Ã¼ï¿½ ñª°¨ï² ñ ¯ ð®«¿ì¨Šcreate_admin.py
+=======
+# Ëîêàëüíûé ñêðèïò ñ ïàðîëÿìè
+create_admin.py
+>>>>>>> github/main
